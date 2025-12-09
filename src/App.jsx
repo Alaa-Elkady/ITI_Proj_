@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import Header from "./Components/header";
+import Header from "./Components/Header";
 import ProductsPage from "./Pages/ProductsPage";
 import DetailsPage from "./Pages/DetailsPage";
 import BlogPage from "./Pages/BlogPage";
