@@ -1,5 +1,5 @@
-// import search_icon from "/React/ITI_Proj/src/assets/loupe.png";
-import top from "/React/ITI_Proj/src/assets/top.png";
+import search_icon from "../../assets/loupe.png";
+import top from "../../assets/top.png";
 import './Style.css'
 function SearchBar({setQuery}) {
   return (
@@ -13,8 +13,7 @@ function SearchBar({setQuery}) {
           onChange={e=>setQuery(e.target.value)}
           placeholder="Search for a product..."
         />
-{/* 
-        <img className="search__icon" src={search_icon} alt="" /> */}
+        <img className="search__icon" src={search_icon} alt="" /> 
       </div>
     </div>
   );
