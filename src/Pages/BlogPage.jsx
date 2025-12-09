@@ -13,6 +13,7 @@ function BlogPage() {
 
   return (
     <div>
+   
       <BlogForm addBlog={addBlog} />
       <BlogPosts blogs={blogs} />
     </div>
