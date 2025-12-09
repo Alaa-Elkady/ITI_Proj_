@@ -1,0 +1,37 @@
+.details__section{
+    width: 100%;
+}
+.details{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-around;
+    margin: 10px 0;
+    
+}
+h1{
+    color: #B88E2F;
+    margin: 30px auto;
+    text-align: center;
+}
+.product_img{
+    width: 300px;
+}
+.product__details{
+    width: 500px;
+    font-size: 16px;
+}
+
+.product__details div{
+    margin: 10px;
+}
+.product__old__price .line{
+    text-decoration: line-through;
+}
+span{
+    font-weight: bold;
+    text-transform: capitalize;
+    font-size: 18px;
+    color: #B88E2F;
+    text-decoration: none;
+}
